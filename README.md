@@ -7,7 +7,7 @@ An Android app that listens to a conversation and shows live subtitles plus an E
 
 ## ⬇️ Download
 
-**[Download BlipTranslator.apk (latest version)](https://github.com/viohnguyen/BlipTranslator/releases/latest/download/BlipTranslator.apk)** (about 59 MB)
+**[Download BlipTranslator.apk (latest version)](https://github.com/viohnguyen/BlipTranslator/releases/latest/download/BlipTranslator.apk)** (about 52 MB)
 
 All versions: [Releases](https://github.com/viohnguyen/BlipTranslator/releases)
 
@@ -30,6 +30,7 @@ All versions: [Releases](https://github.com/viohnguyen/BlipTranslator/releases)
 5. Choose the languages at the top, then tap **Blip** to start listening. Allow the microphone when asked.
 
 Tap **Done** after a conversation to save it as a transcript.
+In **Transcripts**, tap **Create memo** to have the AI write a detailed meeting memo, with every number and name kept word for word.
 
 ## Cài đặt (Tiếng Việt)
 
