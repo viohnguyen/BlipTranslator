@@ -1,9 +1,10 @@
 # Blip Translator
 
-An Android app that listens to a conversation and shows live subtitles plus an English translation,
+An Android app that listens to a conversation and shows live subtitles plus a translation,
 **all on the phone, with no internet needed** after the first setup.
 
 **Languages:** Japanese, Chinese, Cantonese, Korean and French, each ⇄ English.
+All six can also be translated **into Vietnamese** (translation only; the app does not listen to Vietnamese).
 
 ## ⬇️ Download
 
@@ -42,6 +43,8 @@ In **Transcripts**, tap **Create memo** to have the AI write a detailed meeting 
 
 ## Notes
 
+- The first time you translate into Vietnamese, the app needs internet to download a small language pack.
+- Memos are written in English.
 - **AI processor** (Settings): *Automatic* uses the phone's GPU when it works and the CPU otherwise.
   Phones with a Qualcomm Snapdragon chip are the most likely to benefit from the GPU.
 - On low-end phones each AI translation can take 10–20 seconds; an instant rough translation is shown first.
